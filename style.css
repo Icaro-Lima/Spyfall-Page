@@ -46,11 +46,15 @@ nav .help:hover,nav .lang:hover,nav .icon:hover{background:#17353b}
 .dark .welcome{background:#0e242ced;backdrop-filter:blur(18px)}
 .light .welcome{background:#fffaf1fa}
 .rejoin{display:grid;gap:8px;max-height:156px;overflow:auto}
-.rejoin>div,.loading{display:flex;align-items:center;gap:6px}
-.rejoin .soft{flex:1;justify-content:flex-start;color:var(--accent);text-align:left;padding-inline:12px}
+.rejoin>div{display:flex}
+.rejoin button{background:var(--tint);transition:none;outline-offset:-3px}
+.rejoin button:not(:disabled):hover{filter:none;background:color-mix(in srgb,var(--tint) 88%,var(--ink))}
+.rejoin button:active{transform:none}
+.rejoin .soft{flex:1;justify-content:flex-start;color:var(--accent);text-align:left;padding-inline:12px;border-radius:11px 0 0 11px}
 .rejoin span{overflow-wrap:anywhere}
 .rejoin b{margin-left:auto;font:700 13px ui-monospace,monospace;letter-spacing:.06em}
-.rejoin .icon{color:var(--muted)}
+.rejoin .icon{color:var(--muted);width:44px;height:auto;border-left:1px solid var(--line);border-radius:0 11px 11px 0}
+.loading{display:flex;align-items:center;gap:6px}
 .loading .accent{color:inherit;text-decoration:underline}
 .tabs,.seg{display:flex;background:var(--field);padding:4px;border-radius:12px;gap:4px;border:1px solid var(--line)}
 .tabs button,.seg button{border-radius:8px;flex:1;min-height:41px;color:var(--muted);font-size:14px;gap:7px}
