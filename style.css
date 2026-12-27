@@ -111,14 +111,22 @@ nav .help:hover,nav .lang:hover,nav .icon:hover{background:#17353b}
 .accent{color:var(--accent);font-size:14px;min-height:32px}
 .selection{margin:16px 0;justify-content:start;gap:10px 16px}
 .selection .accent:disabled{opacity:.5}
-.selection .soft{margin-left:auto}
+.locations{container-type:inline-size}
+.locations header{flex-wrap:nowrap}
+.selection [aria-expanded]{margin-left:auto}
 .locations h3{display:flex;align-items:center;gap:12px;margin:20px 0 12px}
 .locations h3::after{content:"";flex:1;border-top:1px solid var(--line)}
-@media(max-width:900px){
-  .selection{column-gap:8px}
+@container (max-width:480px){
   .selection .seg{width:100%}
   .selection button{min-height:40px}
-  .selection .soft{padding-inline:10px}
+  .locations h2:has(+button){display:grid;grid-template-columns:auto 1fr;row-gap:3px;flex-shrink:0}
+  .locations h2 small{grid-column:2}
+  .locations header .soft{padding-inline:10px}
+}
+@container (max-width:360px){
+  .locations header .soft{font-size:13px;padding-inline:8px}
+  .locations header .soft svg{display:none}
+  .locations h2 small{grid-column:1/-1;font-size:12px}
 }
 .tiles,.names{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(137px,100%),1fr))}
 .names{grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:8px}
