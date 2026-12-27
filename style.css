@@ -112,6 +112,8 @@ nav .help:hover,nav .lang:hover,nav .icon:hover{background:#17353b}
 .selection{margin:16px 0;justify-content:start;gap:10px 16px}
 .selection .accent:disabled{opacity:.5}
 .selection .soft{margin-left:auto}
+.locations h3{display:flex;align-items:center;gap:12px;margin:20px 0 12px}
+.locations h3::after{content:"";flex:1;border-top:1px solid var(--line)}
 @media(max-width:900px){
   .selection{column-gap:8px}
   .selection .seg{width:100%}
@@ -123,6 +125,7 @@ nav .help:hover,nav .lang:hover,nav .icon:hover{background:#17353b}
 .tile{min-width:0;position:relative;background:var(--field);border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
 .tileMain{width:100%;height:100%;flex-direction:column;gap:0;position:relative;font-size:14px;text-align:left;align-items:stretch;justify-content:flex-start;overflow-wrap:anywhere}
 .tileMain span{padding:11px 10px;line-height:1.25}
+.tileMain small{display:block;color:var(--accent);font-weight:650;margin-top:4px}
 .tileMain:has(+.inspect) span{padding-right:34px}
 .tile:focus-within{outline:2px solid var(--accent)}
 .tile:hover{box-shadow:0 0 0 2px var(--accent)}
