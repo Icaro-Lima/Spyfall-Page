@@ -125,7 +125,6 @@ nav .help:hover,nav .lang:hover,nav .icon:hover{background:#17353b}
 .tile{min-width:0;position:relative;background:var(--field);border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
 .tileMain{width:100%;height:100%;flex-direction:column;gap:0;position:relative;font-size:14px;text-align:left;align-items:stretch;justify-content:flex-start;overflow-wrap:anywhere}
 .tileMain span{padding:11px 10px;line-height:1.25}
-.tileMain small{display:block;color:var(--accent);font-weight:650;margin-top:4px}
 .tileMain:has(+.inspect) span{padding-right:34px}
 .tile:focus-within{outline:2px solid var(--accent)}
 .tile:hover{box-shadow:0 0 0 2px var(--accent)}
@@ -233,3 +232,26 @@ input[type=file]{font-size:13px}
 }
 @media(max-width:375px){.tabs svg{display:none}.welcome{padding:16px}.tag{letter-spacing:.1em}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Moderator's saved locations */
+.library{gap:12px}
+.library [role=alert]{position:sticky;top:0;z-index:1;background:var(--panel);padding:8px 0}
+.library details{border:1px solid var(--line);border-radius:12px;padding:0 12px}
+.library summary{padding:13px 0;cursor:pointer;font-weight:650;overflow-wrap:anywhere}
+.library summary small{float:right;margin:2px 0 0 10px}
+.packActions{justify-content:start;gap:4px 14px;font-size:14px;padding:4px 0}
+.packActions button{min-height:36px}
+.packActions .red{margin-left:auto}
+.libraryCard{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding:4px 0}
+.libraryCard .icon{color:var(--muted)}
+.libraryCard .icon:hover{color:var(--red)}
+.libraryCard .toggle{min-width:0;min-height:44px;color:var(--ink);text-align:left;overflow-wrap:anywhere;font-weight:600}
+.libraryCard img,.libraryCard .toggle svg{width:36px;height:36px;border-radius:7px;flex-shrink:0}
+.libraryCard .toggle svg{background:var(--tint);padding:8px;color:var(--muted)}
+.libraryCard .switch{flex-shrink:0}
+.libraryForm .primary{width:auto;min-height:44px}
+.libraryForm select{display:block;width:100%;margin-top:7px}
+.libraryForm input:is([type=checkbox],[type=radio]){width:18px;height:18px;accent-color:var(--accent);vertical-align:middle;margin:0 10px 0 0}
+.libraryForm label:has(input:is([type=checkbox],[type=radio])){cursor:pointer;overflow-wrap:anywhere}
+.moveList{max-height:45dvh;overflow:auto}
+.moveList label{padding:11px 4px;border-bottom:1px solid var(--line)}
